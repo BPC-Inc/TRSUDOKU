@@ -15,15 +15,15 @@ TRSUDOKU is a version of the classic Sudoku puzzle game written in BASIC for the
 
 ## Model I Installation
 
-This game should work on a 16K model I or one with an expansion interface.  To install, simply download the TRSUD1.DMK file, insert it into a drive slot under trs80gp using TRS-DOS, then start BASIC in the emulator.  You can hit Enter on files and memory, then run the command:
+This game should work on a 16K model I or one with an expansion interface.  To install, simply download the [TRSUD1.dmk](./TRSUD1.dmk) file, insert it into a drive slot under [trs80gp](http://48k.ca/trs80gp.html) using TRS-DOS, then start BASIC in the emulator.  You can hit Enter on files and memory, then run the command:
 
 `RUN "TRSUDOKU/BAS"` 
 
 ## Model III Installation
-Download the TRSUD3.DMK file, insert it into a drive slot under trs80gp using LDOS, then start BASIC in the emulator.  To launch the game run the command:
+Download the [TRSUD3.dmk](./TRSUD3.dmk) file, insert it into a drive slot under trs80gp using LDOS, then start BASIC in the emulator.  To launch the game run the command:
 
 `RUN "TRSUDOKU/BAS"` 
 
-You can also paste the TRSUDOKU.BAS file into an emulator and run it that way.
+You can also paste the [TRSUDOKU.BAS](source/TRSUDOKU.BAS) file into an emulator and run it that way.
 
 Enjoy!
